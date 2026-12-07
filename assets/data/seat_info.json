@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-07 01:59:59",
+ "updatedAt": "2026-12-07 11:22:34",
  "libraries": {
   "광진정보도서관": [
    {
     "rdrmNm": "제1열람실",
     "total": 229,
-    "used": 89,
-    "remain": 140
+    "used": 97,
+    "remain": 132
    },
    {
     "rdrmNm": "제2열람실",
     "total": 229,
-    "used": 89,
-    "remain": 140
+    "used": 97,
+    "remain": 132
    }
   ],
   "중랑구립면목정보도서관": [
@@ -57,8 +57,8 @@
    {
     "rdrmNm": "열람실",
     "total": 114,
-    "used": 15,
-    "remain": 95
+    "used": 80,
+    "remain": 30
    }
   ],
   "마포중앙도서관": [
@@ -79,16 +79,16 @@
    {
     "rdrmNm": "일반열람실",
     "total": 72,
-    "used": 16,
-    "remain": 56
+    "used": 9,
+    "remain": 63
    }
   ],
   "강서구립 곰달래도서관": [
    {
     "rdrmNm": "열람실",
     "total": 90,
-    "used": 31,
-    "remain": 59
+    "used": 32,
+    "remain": 58
    }
   ],
   "강서구립 등빛도서관": [
@@ -117,8 +117,8 @@
    {
     "rdrmNm": "집중학습실",
     "total": 62,
-    "used": 18,
-    "remain": 44
+    "used": 24,
+    "remain": 38
    },
    {
     "rdrmNm": "노트북전용석",
@@ -129,8 +129,8 @@
    {
     "rdrmNm": "복도열람석",
     "total": 4,
-    "used": 1,
-    "remain": 3
+    "used": 2,
+    "remain": 2
    },
    {
     "rdrmNm": "DVD감상실",
@@ -149,20 +149,20 @@
    {
     "rdrmNm": "노트북석",
     "total": 12,
-    "used": 12,
-    "remain": 0
+    "used": 7,
+    "remain": 5
    },
    {
     "rdrmNm": "정보자료실",
     "total": 2,
-    "used": 1,
-    "remain": 1
+    "used": 0,
+    "remain": 2
    },
    {
     "rdrmNm": "집중열람실",
     "total": 78,
-    "used": 26,
-    "remain": 52
+    "used": 24,
+    "remain": 54
    }
   ],
   "도곡정보문화도서관": [
@@ -195,20 +195,20 @@
    {
     "rdrmNm": "1층 노트북석",
     "total": 8,
-    "used": 6,
-    "remain": 2
+    "used": 7,
+    "remain": 1
    },
    {
     "rdrmNm": "1.5층 계단 열람석",
     "total": 36,
-    "used": 5,
-    "remain": 31
+    "used": 21,
+    "remain": 15
    },
    {
     "rdrmNm": "2층 열람석",
     "total": 30,
-    "used": 9,
-    "remain": 21
+    "used": 13,
+    "remain": 17
    }
   ],
   "역삼2동작은도서관": [
@@ -223,28 +223,28 @@
    {
     "rdrmNm": "열람실",
     "total": 70,
-    "used": 35,
-    "remain": 34
+    "used": 27,
+    "remain": 42
    },
    {
     "rdrmNm": "노트북실",
     "total": 12,
-    "used": 11,
-    "remain": 1
+    "used": 12,
+    "remain": 0
    }
   ],
   "정관도서관": [
    {
     "rdrmNm": "남자열람실",
     "total": 121,
-    "used": 92,
-    "remain": 29
+    "used": 95,
+    "remain": 26
    },
    {
     "rdrmNm": "여자열람실",
     "total": 111,
-    "used": 95,
-    "remain": 16
+    "used": 85,
+    "remain": 26
    }
   ],
   "수성구립용학도서관": [
@@ -385,26 +385,26 @@
    {
     "rdrmNm": "제1열람실(성인)",
     "total": 146,
-    "used": 105,
-    "remain": 41
+    "used": 122,
+    "remain": 24
    },
    {
     "rdrmNm": "제2열람실(노트북겸용)",
     "total": 120,
-    "used": 69,
-    "remain": 51
+    "used": 64,
+    "remain": 56
    },
    {
     "rdrmNm": "노트북코너(3층)",
     "total": 14,
-    "used": 10,
-    "remain": 4
+    "used": 6,
+    "remain": 8
    },
    {
     "rdrmNm": "노트북코너(4층)",
     "total": 90,
-    "used": 52,
-    "remain": 38
+    "used": 66,
+    "remain": 24
    }
   ],
   "무지개도서관": [
@@ -425,66 +425,66 @@
    {
     "rdrmNm": "노트북실",
     "total": 92,
-    "used": 27,
-    "remain": 65
+    "used": 40,
+    "remain": 52
    },
    {
     "rdrmNm": "제1열람실",
     "total": 97,
-    "used": 11,
-    "remain": 86
+    "used": 18,
+    "remain": 79
    },
    {
     "rdrmNm": "제2열람실",
     "total": 103,
-    "used": 25,
-    "remain": 78
+    "used": 21,
+    "remain": 82
    }
   ],
   "분당도서관": [
    {
     "rdrmNm": "1열람실",
     "total": 222,
-    "used": 202,
-    "remain": 20
+    "used": 172,
+    "remain": 50
    },
    {
     "rdrmNm": "1열람실(노트북겸용)",
     "total": 48,
-    "used": 34,
-    "remain": 14
+    "used": 39,
+    "remain": 9
    },
    {
     "rdrmNm": "1열람실(노트북겸용)",
     "total": 34,
-    "used": 21,
-    "remain": 13
+    "used": 23,
+    "remain": 11
    },
    {
     "rdrmNm": "2열람실(노트북전용)",
     "total": 90,
-    "used": 56,
-    "remain": 34
+    "used": 64,
+    "remain": 26
    },
    {
     "rdrmNm": "3열람실(성인)",
     "total": 100,
-    "used": 71,
-    "remain": 29
+    "used": 76,
+    "remain": 24
    }
   ],
   "서현도서관": [
    {
     "rdrmNm": "제1열람실 (3층)",
     "total": 150,
-    "used": 84,
-    "remain": 66
+    "used": 60,
+    "remain": 90
    },
    {
     "rdrmNm": "제2열람실 (4층)",
     "total": 52,
-    "used": 40,
-    "remain": 12
+    "used": 23,
+    "remain": 29
    },
    {
     "rdrmNm": "노트북실 (4층)",
@@ -497,34 +497,34 @@
    {
     "rdrmNm": "노트북실",
     "total": 73,
-    "used": 29,
-    "remain": 44
+    "used": 27,
+    "remain": 46
    },
    {
     "rdrmNm": "일반열람실",
     "total": 91,
-    "used": 61,
-    "remain": 30
+    "used": 32,
+    "remain": 59
    }
   ],
   "수정중앙": [
    {
     "rdrmNm": "집중학습존",
     "total": 116,
-    "used": 93,
-    "remain": 23
+    "used": 98,
+    "remain": 18
    },
    {
     "rdrmNm": "하이브리드존",
     "total": 24,
-    "used": 18,
-    "remain": 6
+    "used": 5,
+    "remain": 19
    },
    {
     "rdrmNm": "노트북존",
     "total": 60,
-    "used": 46,
-    "remain": 14
+    "used": 48,
+    "remain": 12
    }
   ],
   "운중도서관": [
@@ -631,54 +631,54 @@
    {
     "rdrmNm": "열람실1",
     "total": 253,
-    "used": 20,
-    "remain": 232
+    "used": 0,
+    "remain": 252
    },
    {
     "rdrmNm": "열람실2",
     "total": 253,
-    "used": 20,
-    "remain": 232
+    "used": 0,
+    "remain": 252
    }
   ],
   "중원도서관": [
    {
     "rdrmNm": "일반열람실",
     "total": 264,
-    "used": 147,
-    "remain": 117
+    "used": 149,
+    "remain": 115
    },
    {
     "rdrmNm": "e-러닝실",
     "total": 58,
-    "used": 26,
-    "remain": 32
+    "used": 28,
+    "remain": 30
    },
    {
     "rdrmNm": "e-러닝실(키보드작업가능)",
     "total": 24,
-    "used": 2,
-    "remain": 22
+    "used": 8,
+    "remain": 16
    }
   ],
   "판교도서관": [
    {
     "rdrmNm": "제1일반열람실",
     "total": 176,
-    "used": 155,
-    "remain": 21
+    "used": 119,
+    "remain": 57
    },
    {
     "rdrmNm": "노트북전용실",
     "total": 99,
-    "used": 51,
-    "remain": 48
+    "used": 52,
+    "remain": 47
    },
    {
     "rdrmNm": "제2일반열람실",
     "total": 140,
-    "used": 124,
-    "remain": 16
+    "used": 103,
+    "remain": 37
    },
    {
     "rdrmNm": "성인열람실",
@@ -689,34 +689,34 @@
    {
     "rdrmNm": "디지털라운지(1층)",
     "total": 117,
-    "used": 54,
-    "remain": 63
+    "used": 26,
+    "remain": 91
    }
   ],
   "판교어린이도서관": [
    {
     "rdrmNm": "제1열람실(성인전용/칸막이)",
     "total": 80,
-    "used": 70,
-    "remain": 10
+    "used": 73,
+    "remain": 7
    },
    {
     "rdrmNm": "제1열람실(성인-중고생/칸막이)",
     "total": 156,
-    "used": 149,
-    "remain": 7
+    "used": 139,
+    "remain": 17
    },
    {
     "rdrmNm": "제2열람실(성인-중고생/오픈석)",
     "total": 122,
-    "used": 116,
-    "remain": 6
+    "used": 112,
+    "remain": 10
    },
    {
     "rdrmNm": "노트북실(성인-중고생/오픈석)",
     "total": 48,
-    "used": 35,
-    "remain": 13
+    "used": 31,
+    "remain": 17
    }
   ],
   "해오름도서관": [
@@ -737,14 +737,14 @@
    {
     "rdrmNm": "제1열람실",
     "total": 56,
-    "used": 31,
-    "remain": 25
+    "used": 33,
+    "remain": 23
    },
    {
     "rdrmNm": "제2열람실",
     "total": 44,
-    "used": 21,
-    "remain": 23
+    "used": 14,
+    "remain": 30
    },
    {
     "rdrmNm": "노트북실",
@@ -757,46 +757,46 @@
    {
     "rdrmNm": "일반열람실",
     "total": 152,
-    "used": 101,
-    "remain": 51
+    "used": 116,
+    "remain": 36
    },
    {
     "rdrmNm": "노트북실",
     "total": 48,
-    "used": 1,
-    "remain": 47
+    "used": 12,
+    "remain": 36
    },
    {
     "rdrmNm": "남학생실",
     "total": 32,
-    "used": 32,
-    "remain": 0
+    "used": 31,
+    "remain": 1
    },
    {
     "rdrmNm": "여학생실",
     "total": 32,
-    "used": 32,
-    "remain": 0
+    "used": 30,
+    "remain": 2
    }
   ],
   "박달도서관": [
    {
     "rdrmNm": "여자열람실",
     "total": 74,
-    "used": 62,
-    "remain": 12
+    "used": 60,
+    "remain": 14
    },
    {
     "rdrmNm": "남자열람실",
     "total": 80,
-    "used": 49,
-    "remain": 31
+    "used": 54,
+    "remain": 26
    },
    {
     "rdrmNm": "노트북실",
     "total": 31,
-    "used": 8,
-    "remain": 23
+    "used": 7,
+    "remain": 24
    }
   ],
   "비산도서관": [
@@ -843,8 +843,8 @@
    {
     "rdrmNm": "일반열람실",
     "total": 140,
-    "used": 136,
-    "remain": 4
+    "used": 135,
+    "remain": 5
    },
    {
     "rdrmNm": "노트북실",
@@ -915,40 +915,40 @@
    {
     "rdrmNm": "일반열람실",
     "total": 85,
-    "used": 63,
-    "remain": 22
+    "used": 57,
+    "remain": 28
    },
    {
     "rdrmNm": "노트북실",
     "total": 32,
-    "used": 20,
-    "remain": 12
+    "used": 18,
+    "remain": 14
    }
   ],
   "한울빛도서관": [
    {
     "rdrmNm": "1열람실(일반)",
     "total": 54,
-    "used": 39,
-    "remain": 15
+    "used": 46,
+    "remain": 8
    },
    {
     "rdrmNm": "2열람실(남자)",
     "total": 54,
-    "used": 44,
-    "remain": 10
+    "used": 49,
+    "remain": 5
    },
    {
     "rdrmNm": "3열람실(여자)",
     "total": 54,
-    "used": 50,
-    "remain": 4
+    "used": 49,
+    "remain": 5
    },
    {
     "rdrmNm": "노트북실",
     "total": 19,
-    "used": 9,
-    "remain": 10
+    "used": 12,
+    "remain": 7
    }
   ],
   "광명도서관": [
@@ -1009,30 +1009,30 @@
    {
     "rdrmNm": "일반열람실(칸막이)",
     "total": 252,
-    "used": 46,
-    "remain": 206
+    "used": 85,
+    "remain": 167
    },
    {
     "rdrmNm": "창의열람실",
     "total": 34,
-    "used": 16,
-    "remain": 12
+    "used": 17,
+    "remain": 11
    }
   ],
   "동두천시립도서관": [
    {
     "rdrmNm": "열람실",
     "total": 128,
-    "used": 114,
-    "remain": 14
+    "used": 128,
+    "remain": 0
    }
   ],
   "가좌도서관": [
    {
     "rdrmNm": "4층 열람실",
     "total": 122,
-    "used": 17,
-    "remain": 105
+    "used": 79,
+    "remain": 43
    }
   ],
   "대화도서관": [
@@ -1055,16 +1055,16 @@
    {
     "rdrmNm": "3층 열람실",
     "total": 110,
-    "used": 47,
-    "remain": 63
+    "used": 52,
+    "remain": 58
    }
   ],
   "식사도서관": [
    {
     "rdrmNm": "3층 열람실",
     "total": 194,
-    "used": 31,
-    "remain": 163
+    "used": 60,
+    "remain": 134
    }
   ],
   "신원도서관": [
@@ -1079,8 +1079,8 @@
    {
     "rdrmNm": "3층 열람실",
     "total": 134,
-    "used": 36,
-    "remain": 97
+    "used": 66,
+    "remain": 67
    }
   ],
   "행신도서관": [
@@ -1135,14 +1135,14 @@
    {
     "rdrmNm": "일반열람실",
     "total": 79,
-    "used": 7,
-    "remain": 72
+    "used": 12,
+    "remain": 67
    },
    {
     "rdrmNm": "청소년열람실",
     "total": 28,
-    "used": 0,
-    "remain": 28
+    "used": 2,
+    "remain": 26
    }
   ],
   "별빛도서관": [
@@ -1177,8 +1177,8 @@
    {
     "rdrmNm": "일반열람실",
     "total": 108,
-    "used": 13,
-    "remain": 95
+    "used": 34,
+    "remain": 74
    }
   ],
   "진접도서관": [
@@ -1243,14 +1243,14 @@
    {
     "rdrmNm": "5층 열람실",
     "total": 190,
-    "used": 172,
-    "remain": 18
+    "used": 136,
+    "remain": 54
    },
    {
     "rdrmNm": "2층 노트북석",
     "total": 14,
-    "used": 9,
-    "remain": 5
+    "used": 14,
+    "remain": 0
    }
   ],
   "꿈두레도서관": [
@@ -1293,36 +1293,36 @@
    {
     "rdrmNm": "열람실",
     "total": 194,
-    "used": 166,
-    "remain": 28
+    "used": 188,
+    "remain": 6
    },
    {
     "rdrmNm": "노트북실",
     "total": 14,
-    "used": 7,
-    "remain": 7
+    "used": 11,
+    "remain": 3
    }
   ],
   "부곡도서관": [
    {
     "rdrmNm": "노트북실",
     "total": 34,
-    "used": 20,
-    "remain": 14
+    "used": 32,
+    "remain": 2
    },
    {
     "rdrmNm": "일반열람실",
     "total": 84,
-    "used": 62,
-    "remain": 22
+    "used": 78,
+    "remain": 6
    }
   ],
   "산본도서관": [
    {
     "rdrmNm": "열람실",
     "total": 120,
-    "used": 51,
-    "remain": 69
+    "used": 91,
+    "remain": 29
    }
   ],
   "기흥도서관": [
@@ -1343,28 +1343,28 @@
    {
     "rdrmNm": "열람실(일반)",
     "total": 156,
-    "used": 31,
-    "remain": 125
+    "used": 37,
+    "remain": 119
    },
    {
     "rdrmNm": "열람실(청소년)",
     "total": 102,
-    "used": 0,
-    "remain": 102
+    "used": 19,
+    "remain": 83
    },
    {
     "rdrmNm": "노트북석",
     "total": 29,
-    "used": 26,
-    "remain": 3
+    "used": 13,
+    "remain": 16
    }
   ],
   "보라도서관": [
    {
     "rdrmNm": "보라도서관 열람실",
     "total": 134,
-    "used": 16,
-    "remain": 118
+    "used": 35,
+    "remain": 99
    }
   ],
   "상현도서관": [
@@ -1427,14 +1427,14 @@
    {
     "rdrmNm": "열람실",
     "total": 180,
-    "used": 20,
-    "remain": 160
+    "used": 15,
+    "remain": 165
    },
    {
     "rdrmNm": "노트북실",
     "total": 56,
-    "used": 15,
-    "remain": 40
+    "used": 14,
+    "remain": 41
    }
   ],
   "이천시립도서관": [
@@ -1447,20 +1447,20 @@
    {
     "rdrmNm": "제1 열람실",
     "total": 72,
-    "used": 4,
-    "remain": 68
+    "used": 5,
+    "remain": 67
    },
    {
     "rdrmNm": "제2 열람실",
     "total": 104,
-    "used": 15,
-    "remain": 89
+    "used": 22,
+    "remain": 82
    },
    {
     "rdrmNm": "제1 노트북실",
     "total": 28,
-    "used": 6,
-    "remain": 22
+    "used": 9,
+    "remain": 19
    },
    {
     "rdrmNm": "제2 노트북실",
@@ -1473,8 +1473,8 @@
    {
     "rdrmNm": "꿈꾸는 숲",
     "total": 31,
-    "used": 4,
-    "remain": 27
+    "used": 21,
+    "remain": 10
    }
   ],
   "이천시립청미도서관": [
@@ -1571,14 +1571,14 @@
    {
     "rdrmNm": "일반열람실",
     "total": 81,
-    "used": 10,
-    "remain": 71
+    "used": 21,
+    "remain": 60
    },
    {
     "rdrmNm": "미디어 열람실",
     "total": 65,
-    "used": 8,
-    "remain": 57
+    "used": 13,
+    "remain": 52
    },
    {
     "rdrmNm": "노트북열람실",
@@ -1591,20 +1591,20 @@
    {
     "rdrmNm": "일반열람실1",
     "total": 85,
-    "used": 10,
-    "remain": 75
+    "used": 18,
+    "remain": 67
    },
    {
     "rdrmNm": "일반열람실2",
     "total": 54,
-    "used": 4,
-    "remain": 50
+    "used": 5,
+    "remain": 49
    },
    {
     "rdrmNm": "노트북실",
     "total": 30,
-    "used": 11,
-    "remain": 19
+    "used": 10,
+    "remain": 20
    }
   ],
   "곤지암도서관": [
@@ -1645,14 +1645,14 @@
    {
     "rdrmNm": "일반열람실 l",
     "total": 120,
-    "used": 7,
-    "remain": 113
+    "used": 15,
+    "remain": 105
    },
    {
     "rdrmNm": "일반열람실 ll",
     "total": 120,
-    "used": 7,
-    "remain": 113
+    "used": 15,
+    "remain": 105
    }
   ],
   "맹동혁신도서관": [
@@ -1689,8 +1689,8 @@
    {
     "rdrmNm": "자유열람실",
     "total": 124,
-    "used": 0,
-    "remain": 124
+    "used": 1,
+    "remain": 123
    }
   ],
   "연향도서관": [
@@ -1721,48 +1721,48 @@
    {
     "rdrmNm": "자유열람실(1실)",
     "total": 75,
-    "used": 57,
-    "remain": 18
+    "used": 65,
+    "remain": 10
    },
    {
     "rdrmNm": "자유열람실(2실)",
     "total": 40,
-    "used": 27,
-    "remain": 13
+    "used": 31,
+    "remain": 9
    }
   ],
   "삼천도서관": [
    {
     "rdrmNm": "열람공간",
     "total": 105,
-    "used": 71,
-    "remain": 34
+    "used": 79,
+    "remain": 26
    },
    {
     "rdrmNm": "책너머공간",
     "total": 30,
-    "used": 18,
-    "remain": 12
+    "used": 17,
+    "remain": 13
    }
   ],
   "효자도서관": [
    {
     "rdrmNm": "제1열람실",
     "total": 122,
-    "used": 97,
-    "remain": 25
+    "used": 104,
+    "remain": 18
    },
    {
     "rdrmNm": "제2열람실",
     "total": 101,
-    "used": 81,
-    "remain": 20
+    "used": 87,
+    "remain": 14
    },
    {
     "rdrmNm": "제3열람실",
     "total": 40,
-    "used": 26,
-    "remain": 14
+    "used": 28,
+    "remain": 12
    }
   ],
   "군산시립도서관": [
