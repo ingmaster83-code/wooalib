@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22 16:14:51",
+ "updatedAt": "2026-12-22 21:33:49",
  "libraries": {
   "광진정보도서관": [
    {
@@ -253,22 +253,6 @@
     "total": 0,
     "used": 0,
     "remain": 0
-   }
-  ],
-  "선학별빛도서관": [
-   {
-    "rdrmNm": "학습열람실",
-    "total": 32,
-    "used": 0,
-    "remain": 32
-   }
-  ],
-  "연수청학도서관": [
-   {
-    "rdrmNm": "일반 열람실",
-    "total": 146,
-    "used": 0,
-    "remain": 144
    }
   ],
   "남동논현도서관": [
@@ -969,8 +953,8 @@
    {
     "rdrmNm": "3층 열람실",
     "total": 152,
-    "used": 1,
-    "remain": 150
+    "used": 0,
+    "remain": 151
    },
    {
     "rdrmNm": "4층 열람실",
@@ -1079,8 +1063,8 @@
    {
     "rdrmNm": "3층 열람실",
     "total": 134,
-    "used": 23,
-    "remain": 110
+    "used": 0,
+    "remain": 133
    }
   ],
   "행신도서관": [
@@ -1715,6 +1699,54 @@
     "total": 226,
     "used": 226,
     "remain": 0
+   }
+  ],
+  "건지도서관": [
+   {
+    "rdrmNm": "자유열람실(1실)",
+    "total": 75,
+    "used": 68,
+    "remain": 7
+   },
+   {
+    "rdrmNm": "자유열람실(2실)",
+    "total": 40,
+    "used": 37,
+    "remain": 3
+   }
+  ],
+  "삼천도서관": [
+   {
+    "rdrmNm": "열람공간",
+    "total": 105,
+    "used": 102,
+    "remain": 3
+   },
+   {
+    "rdrmNm": "책너머공간",
+    "total": 30,
+    "used": 30,
+    "remain": 0
+   }
+  ],
+  "효자도서관": [
+   {
+    "rdrmNm": "제1열람실",
+    "total": 122,
+    "used": 114,
+    "remain": 8
+   },
+   {
+    "rdrmNm": "제2열람실",
+    "total": 101,
+    "used": 96,
+    "remain": 5
+   },
+   {
+    "rdrmNm": "제3열람실",
+    "total": 40,
+    "used": 35,
+    "remain": 5
    }
   ],
   "군산시립도서관": [
